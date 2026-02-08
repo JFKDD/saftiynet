@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل الأمان الرقمي المستدام</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        :root { 
+            --navy-dark: #0a192f; 
+            --navy-light: #112240;
+            --deep-orange: #d35400; /* البرتقالي الغامق المطلوب */
+            --gold: #c5a059; 
+            --white: #ffffff; 
+        }
+
+        body { 
+            background: radial-gradient(circle at top, var(--navy-light) 0%, var(--navy-dark) 100%); 
+            color: var(--white); 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        
+        .logo-container { text-align: center; padding: 40px 0 10px 0; }
+        .logo-container img { max-width: 90px; height: auto; border-radius:70% ; filter: drop-shadow(0 0 10px rgba(197, 160, 89, 0.2)); }
+
+        .hero { 
+            text-align: center; 
+            padding: 20px 0; 
+            border-bottom: 2px solid var(--gold);
+            margin-bottom: 40px;
+        }
+        .hero h1 { color: var(--gold); margin: 0; font-size: 2rem; letter-spacing: 1px; }
+        .hero p { color: var(--white); opacity: 0.8; margin-top: 10px; }
+
+        .container { padding: 0 20px 60px 20px; max-width: 800px; margin: auto; }
+        
+        .card { 
+            background: var(--navy-light); 
+            border-radius: 15px; 
+            padding: 30px; 
+            margin-bottom: 30px; 
+            border-right: 6px solid var(--gold);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-5px); }
+        
+        h2 { color: var(--gold); margin-top: 0; font-size: 1.5rem; margin-bottom: 20px; border-bottom: 1px solid rgba(197, 160, 89, 0.1); padding-bottom: 10px; }
+        
+        .orange-label { 
+            display: block; 
+            color: var(--deep-orange); 
+            font-weight: bold; 
+            font-size: 1.2rem;
+            margin-right: 20px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        p { 
+            color: var(--white); 
+            margin: 0; 
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+        #d{
+            text-align: center;
+        }
+        #gf{
+            margin-right: 400px;
+            height: 85px;
+        }
+
+        footer { text-align: center; padding: 20px; color: var(--gold); font-size: 0.9rem; opacity: 0.7; }
+    </style>
+</head>
+<body>
+
+    <div class="logo-container animate__animated animate__zoomIn">
+        <img src="1.png" alt="شعار الكلية">
+        <img  id="gf" src="2.png" alt="شعار الفعاليه">
+    </div>
+
+    <div class="hero animate__animated animate__fadeIn">
+        <h1>🛡️ دليل الأمان المستدام🛡️</h1>
+        <p id="d">نحو بيئة رقمية آمنة ومحمية</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="card animate__animated animate__fadeInUp">
+            <h2>1. ثورة الأذونات (Permissions)</h2>
+            <span class="orange-label">لماذا؟</span>
+            <p>التطبيقات قد تطلب الوصول لبيانات لا تحتاجها فعلياً لغرض جمع البيانات السلوكية أو التجسس القانوني.</p>
+            <span class="orange-label">الحل:</span>
+            <p>ادخل إلى مدير الأذونات في جهازك وراجع كل تطبيق؛ أغلق صلاحيات الكاميرا، الميكروفون، والموقع للتطبيقات غير الضرورية.</p>
+        </div>
+
+        <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.1s;">
+            <h2>2. تطهير الحسابات (Connected Devices)</h2>
+            <span class="orange-label">لماذا؟</span>
+            <p>بقاء حساباتك مفتوحة على أجهزة قديمة أو متصفحات عامة يمثل ثغرة أمنية دائمة.</p>
+            <span class="orange-label">الحل:</span>
+            <p>تفقد قائمة الأجهزة المرتبطة في حسابات التواصل الاجتماعي (واتساب، جوجل، فيسبوك) وقم بتسجيل الخروج من أي جهاز غير مألوف.</p>
+        </div>
+
+        <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+            <h2>3. التحديثات الأمنية</h2>
+            <span class="orange-label">لماذا؟</span>
+            <p>الثغرات البرمجية تُكتشف يومياً، والتحديث هو الوسيلة الوحيدة لإغلاق الأبواب الخلفية أمام المخترقين.</p>
+            <span class="orange-label">الحل:</span>
+            <p>فعّل التحديث التلقائي لنظام التشغيل وللمتصفحات، ولا تتجاهل إشعارات التحديث لأكثر من يوم واحد.</p>
+        </div>
+
+        <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.3s;">
+            <h2>4. كشف المستور (Data Leaks)</h2>
+            <span class="orange-label">لماذا؟</span>
+            <p>تسريب بيانات المواقع الكبرى يعرض بريدك وكلمة مرورك للبيع في "الدارك ويب" دون علمك.</p>
+            <span class="orange-label">الحل:</span>
+            <p>استخدم موقع "Have I Been Pwned" للتحقق من سلامة بريدك، وفعل ميزة التحقق بخطوتين (2FA) في كل حساباتك.</p>
+        </div>
+
+        <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+            <h2>5. تقليل الأثر الرقمي (Data Minimization)</h2>
+            <span class="orange-label">لماذا؟</span>
+            <p>تراكم البيانات والملفات المؤقتة يزيد من "البصمة الرقمية" التي يمكن استغلالها لتعقبك.</p>
+            <span class="orange-label">الحل:</span>
+            <p>قم بمسح ذاكرة التخزين المؤقت (Cache) دورياً، وانقل ملفاتك الحساسة لوحدات تخزين خارجية مشفرة بعيداً عن السحابة.</p>
+        </div>
+
+    </div>
+
+    <footer style="color: wheat;">
+        جميع الحقوق محفوظة &copy; الكلية الوطنية للعلوم التطبيقية والطبية
+    </footer>
+
+</body>
+</html>
