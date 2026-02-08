@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+4<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -22,6 +22,7 @@
             min-height: 100vh;
             line-height: 1.6;
         }
+        
         
         .logo-container { text-align: center; padding: 40px 0 10px 0; }
         .logo-container img { max-width: 90px; height: auto; border-radius:70% ; filter: drop-shadow(0 0 10px rgba(197, 160, 89, 0.2)); }
@@ -72,6 +73,16 @@
         #gf{
             margin-right: 400px;
             height: 85px;
+        }
+        @media (max-width: 1024px) {
+            #gf{
+                margin-right: 200px;
+                height: 70px;
+            }
+            img{
+                width: 70px;
+                height: auto;
+            }
         }
 
         footer { text-align: center; padding: 20px; color: var(--gold); font-size: 0.9rem; opacity: 0.7; }
